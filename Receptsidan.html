@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Receptovning</title>
+    <link rel="icon" type="image/x-icon" href="imge/logo_1.png" />
+    <link rel="stylesheet" href="css/Receptsidan.css" />
+  </head>
+
+  <body>
+    <!-- 1. Lägg till skip link här, först av allt -->
+    <a href="#main-content" class="skip-link">Hoppa till huvudinnehållet</a>
+    <main>
+      <header>
+        <nav class="navbar">
+          <!-- Logo Section -->
+          <div class="logo-container">
+            <a href="index.html" class="logo-link">
+              <img src="imge/logo_4.png" alt="Company Logo" class="logo" />
+            </a>
+          </div>
+
+          <!-- Hamburger Toggle för Mobil -->
+          <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+          <label for="menu-toggle" class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+
+          <!-- Navigation Links -->
+          <ul class="nav-links">
+            <li><a href="#">Recept</a></li>
+            <li><a href="#">Om sajten</a></li>
+            <li><a href="form.html">Dela recept</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <div class="container">
+        <img class="my_co" src="imge/food.jpg" alt="pankaka" />
+      </div>
+
+      <h1>Enkelt recept på pannkakor</h1>
+      <div class="pannkakor_RB">
+        <p>Det här är ett klassiskt recept på pannkakssmet</p>
+      </div>
+
+      <!-- Skapa denna wrapper runt båda artiklarna -->
+      <div class="recipe-content">
+        <article>
+          <h2>Ingredienser</h2>
+          <ul>
+            <li>2,5 dl vetemjöl</li>
+            <li>0,5 tsk salt</li>
+            <li>6 dl mjölk</li>
+            <li>3 st ägg</li>
+            <li>ca 50 g smör</li>
+          </ul>
+        </article>
+
+        <article class="how-to">
+          <h2>Så här gör du</h2>
+          <ol>
+            <li>Mät upp vetemjöl och salt i en bunke. Blanda.</li>
+            <li>Tillsätt hälften av mjölken och vispa till en jämn smet.</li>
+            <li>Vispa i äggen.</li>
+            <li>
+              Lägg på en smörklick i stekpannan (en smörklick för varje
+              pannkaka). Hetta upp stekpannan på medelhög effekt.
+            </li>
+            <li>För varje pannkaka: Vispa i botten av pannkakssmeten.</li>
+            <li>
+              När ytan stelnat och blivit matt (brukar ta ca 1-2 min) är det
+              dags att vända och grädda andra sidan. Lyft försiktigt med en
+              stekspade och vänd snabbt.
+            </li>
+          </ol>
+        </article>
+      </div>
+
+      <article>
+        <h2>Serveringsförslag</h2>
+        <div class="photo-gallery">
+          <img
+            class="poto"
+            src="imge/ritae-pancake.jpg"
+            alt="Pannkaka servering 1"
+          />
+          <img class="poto" src="imge/scond.jpg" alt="Pannkaka servering 2" />
+        </div>
+      </article>
+      <br />
+      <hr />
+
+      <footer>
+        <p>&copy; 2024 Receptovning. All rights reserved.</p>
+      </footer>
+    </main>
+  </body>
+</html>

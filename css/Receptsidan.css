@@ -1,0 +1,244 @@
+* {
+  box-sizing: border-box;
+}
+
+/* ================= SKIP LINK ================= */
+.skip-link {
+  position: absolute;
+  top: -50px; /* Döljer länken ovanför skärmen som standard */
+  left: 0;
+  background-color: #333;
+  color: #fff;
+  padding: 10px 20px;
+  z-index: 9999;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 0 0 4px 0;
+  transition: top 0.2s ease-in-out;
+}
+
+/* När användaren trycker Tab på tangentbordet och fokuserar på länken hoppar den fram */
+.skip-link:focus {
+  top: 0;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+  line-height: 1.6;
+ 
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+main {
+  width: 100%;
+  max-width: 800px; /* Ändrat från width: 800px för mobilanpassning */
+  overflow: hidden;
+ background-color: #fbf4eb
+}
+
+/* ================= NAVBAR STYLING ================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  background-color: #d4ab6f;
+  position: relative;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+  height: 72px;
+}
+
+.logo {
+  height: 50px;
+  width: auto;
+  display: block;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  display: flex;
+}
+
+.nav-links a {
+  display: flex;
+  align-items: center;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  height: 72px;
+  padding: 0 20px;
+  transition: background-color 0.2s ease;
+}
+
+.nav-links a:hover {
+ background-color: #debea2;
+}
+
+/* Göm checkboxen för hamburgermeny */
+.menu-toggle {
+  display: none;
+}
+
+/* Hamburgermeny-knapp (visas endast på mobil) */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 30px;
+  height: 24px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 100%;
+  height: 3px;
+  background-color: white;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* ================= ÖVRIGT INNEHÅLL ================= */
+p {
+  margin-left: 25px;
+}
+
+.container {
+  width: 100%;
+  height: 414px;
+}
+
+.my_co {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+h1 {
+  color: brown;
+  padding: 10px;
+}
+
+.pannka {
+  background-color: rgba(183, 189, 189, 0.397);
+  display: flex;
+  width: 100%;
+  height: 50px;
+  align-items: center;
+}
+
+.photo-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.poto {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 20px;
+}
+
+h2 {
+  margin-left: 20px;
+}
+
+.how-to {
+  width: 100%;
+  padding-right: 20px;
+}
+
+/* ================= MEDIA QUERIES (MOBIL & SURFPLATTA) ================= */
+@media (max-width: 768px) {
+  body {
+    padding: 0; /* Tar bort yttre padding på mobiler */
+  }
+
+  /* Visa hamburger-ikonen */
+  .hamburger {
+    display: flex;
+  }
+
+  /* Göm vanliga menylänkar och lägg dem i en nedfällbar lista */
+  .nav-links {
+    position: absolute;
+    top: 72px;
+    left: 0;
+    width: 100%;
+    background-color: #333333;
+    flex-direction: column;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-in-out;
+  }
+
+  .nav-links a {
+    height: 50px;
+    padding: 0 30px;
+    border-top: 1px solid #444;
+  }
+
+  /* När checkboxen klickas i (öppna menyn) */
+  .menu-toggle:checked ~ .nav-links {
+    max-height: 300px;
+  }
+
+  /* Anpassning för bilder på mobil */
+  .container {
+    height: 250px;
+  }
+
+  .poto {
+    width: 90%;
+    height: auto;
+    margin: 10px 0;
+  }
+}
+
+.how-to {
+  width: 100%; /* Gör att den anpassar sig efter föräldern */
+}
+
+/* Layout för att lägga avsnitten bredvid varandra på stora skärmar */
+@media (min-width: 769px) {
+  .recipe-content {
+    display: flex;
+    gap: 20px; /* Mellanrum mellan kolumnerna */
+    align-items: flex-start;
+    padding: 0 20px;
+  }
+
+  /* Ingredienser tar lite mindre plats (t.ex. 1 del) */
+  .recipe-content article:first-child {
+    flex: 1;
+    min-width: 220px;
+  }
+
+  /* Så här gör du tar mer plats (t.ex. 2 delar) */
+  .recipe-content article.how-to {
+    flex: 2;
+  }
+}
+
+/* På mobiler (skärmar mindre än 769px) hamnar de automatiskt under varandra */
+@media (max-width: 768px) {
+  .recipe-content {
+    display: block;
+    padding: 0;
+  }
+}

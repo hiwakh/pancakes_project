@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Startsidan</title>
+  </head>
+  <body>
+    <!-- 1. Lägg till skip link här, först av allt -->
+    <a href="#main-content" class="skip-link">Hoppa till huvudinnehållet</a>
+    <main>
+      <header>
+        <nav class="navbar">
+          <!-- Logo Section -->
+          <div class="logo-container">
+            <a href="index.html" class="logo-link">
+              <img src="imge/logo_4.png" alt="Company Logo" class="logo" />
+            </a>
+          </div>
+
+          <!-- Hamburger Toggle för Mobil -->
+          <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+          <label for="menu-toggle" class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+
+          <!-- Navigation Links -->
+          <ul class="nav-links">
+            <li><a href="Receptsidan.html">Recept</a></li>
+            <li><a href="#">Om sajten</a></li>
+            <li><a href="form.html">Dela recept</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <div class="container">
+        <img class="my_co" src="imge/thrad.jpg" alt="pankaka" />
+      </div>
+
+      <div class="lank-lista">
+        <label class="radio-kort">
+          <span>Frukost</span>
+          <input
+            type="radio"
+            name="sida"
+            onclick="window.location.href = 'receptsidan.html'"
+          />
+        </label>
+
+        <label class="radio-kort">
+          <span>Middag</span>
+          <input
+            type="radio"
+            name="sida"
+            onclick="window.location.href = 'https://wikipedia.org'"
+          />
+        </label>
+
+        <label class="radio-kort">
+          <span>Efterrätt</span>
+          <input
+            type="radio"
+            name="sida"
+            onclick="window.location.href = 'https://svt.se'"
+          />
+        </label>
+        <label class="radio-kort">
+          <span>Fika</span>
+          <input
+            type="radio"
+            name="sida"
+            onclick="window.location.href = 'https://svt.se'"
+          />
+        </label>
+      </div>
+
+      <article>
+        <h2>Veckans förslag</h2>
+        <div class="photo-gallery">
+          <div class="photo-row">
+            <h3>Recept 1</h3>
+            <a href="Receptsidan.html">
+              <img
+                class="poto"
+                src="imge/ritae-pancake.jpg"
+                alt="Pannkaka servering 1"
+            /></a>
+            <p>Beskrivning av servering 1</p>
+          </div>
+          <div class="photo-row">
+            <h3>Recept 2</h3>
+            <img class="poto" src="imge/scond.jpg" alt="Pannkaka servering 2" />
+            <p>Beskrivning av servering 2</p>
+          </div>
+          <div class="photo-row">
+            <h3>Recept 3</h3>
+            <img
+              class="poto"
+              src="imge/ritae-pancake.jpg"
+              alt="Pannkaka servering 1"
+            />
+            <p>Beskrivning av servering 3</p>
+          </div>
+          <div class="photo-row">
+            <h3>Recept 4</h3>
+            <img class="poto" src="imge/scond.jpg" alt="Pannkaka servering 2" />
+            <p>Beskrivning av servering 4</p>
+          </div>
+          <div class="photo-row">
+            <h3>Recept 5</h3>
+            <img class="poto" src="imge/scond.jpg" alt="Pannkaka servering 2" />
+            <p>Beskrivning av servering 4</p>
+          </div>
+          <div class="photo-row">
+            <h3>Recept 6</h3>
+            <img class="poto" src="imge/scond.jpg" alt="Pannkaka servering 2" />
+            <p>Beskrivning av servering 4</p>
+          </div>
+        </div>
+      </article>
+      <br />
+      <hr />
+
+      <footer>
+        <p>&copy; 2024 Receptovning. All rights reserved.</p>
+      </footer>
+    </main>
+  </body>
+</html>

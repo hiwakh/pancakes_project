@@ -1,0 +1,45 @@
+.kategori-lista {
+  display: flex;
+  justify-content: center;
+  gap: 32px; /* Mellanrum mellan rutorna */
+  flex-wrap: wrap; /* Gör att raden bryts snyggt på mindre skärmar */
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+.kategori-kort {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none; /* Tar bort understrykning på länken */
+  gap: 10px;
+  transition: transform 0.2s ease;
+}
+
+/* Liten lyft-effekt när man för muspekaren över */
+.kategori-kort:hover {
+  transform: translateY(-4px);
+}
+
+.bild-ruta {
+  width: 110px;
+  height: 110px;
+  background-color: #f3f3f4; /* Ljusgrå bakgrund som på bilden */
+  border-radius: 12px;       /* Rundade hörn */
+  overflow: hidden;          /* Ser till att bilden följer de rundade hörnen */
+  display: flex;
+  align-items: flex-end;     /* Lägger tallriken i nederkant */
+  justify-content: center;
+}
+
+.bild-ruta img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.kategori-kort span {
+  color: #b81d5b; /* Den rosa/cerise textfärgen från bilden */
+  font-size: 16px;
+  font-weight: 500;
+}

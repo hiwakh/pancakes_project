@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="sv">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dela ditt recept</title>
+  <link rel="stylesheet" href="css/form.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <main class="main-content">
+    <header>
+      <nav class="navbar">
+        <!-- Logo Section -->
+        <div class="logo-container">
+          <a href="index.html" class="logo-link">
+            <img src="imge/logo_4.png" alt="Company Logo" class="logo" />
+          </a>
+        </div>
+
+        <!-- Hamburger Toggle för Mobil -->
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+        <label for="menu-toggle" class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <!-- Navigation Links -->
+        <ul class="nav-links">
+          <li><a href="Receptsidan.html">Recept</a></li>
+          <li><a href="#">Om sajten</a></li>
+          <li><a href="form.html">Dela recept</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Huvudinnehåll -->
+
+    <h1>Dela ditt recept</h1>
+    <p class="intro">
+      Gör traditionella tunna pannkakor genom att blanda mjöl, mjölk och ägg
+      och lite salt till en jämn smet. Stek smeten till tunna och smarriga
+      pannkakor och servera med en söt sylt eller salta tillbehör
+    </p>
+
+    <form action="#" method="post" class="recipe-form">
+      <!-- Grupp 1: Om receptet -->
+      <fieldset>
+        <legend>Om receptet</legend>
+
+        <div class="form-group">
+          <label for="recipe-name">Receptets namn <span class="required">*</span></label>
+          <input type="text" id="recipe-name" name="recipe_name" required placeholder="Enkelt recept på pannkakor" />
+        </div>
+
+        <div class="form-group">
+          <label for="category">Kategori</label>
+          <select id="category" name="category">
+            <option value="" disabled selected>Välj kategori</option>
+            <option value="forratt">Frukost</option>
+            <option value="huvudratt">Huvudrätt</option>
+            <option value="efterratt">Efterrätt</option>
+            <option value="bakverk">Ficka</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="time">Tid i minuter</label>
+            <input type="number" id="time" name="time" min="1" />
+          </div>
+
+          <div class="form-group">
+            <label for="servings">Antal portioner</label>
+            <input type="number" id="servings" name="servings" min="1" />
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Grupp 2: Svårighetsgrad -->
+      <fieldset>
+        <legend>Svårighetsgrad</legend>
+        <div class="radio-group">
+          <label class="radio-label">
+            <input type="radio" name="difficulty" value="latt" /> Lätt
+          </label>
+          <label class="radio-label">
+            <input type="radio" name="difficulty" value="medel" /> Medel
+          </label>
+          <label class="radio-label">
+            <input type="radio" name="difficulty" value="svar" /> Svår
+          </label>
+        </div>
+      </fieldset>
+
+      <!-- Grupp 3: Receptet -->
+      <fieldset>
+        <legend>Receptet</legend>
+
+        <div class="form-group">
+          <label for="ingredients"><input type="checkbox" id="ingredient1" name="ingredients" value="vetemjöl" />
+            Vetemjöl</label>
+
+          <label for="ingredient2"><input type="checkbox" id="ingredient2" name="ingredients" value="salt" />
+            Salt</label>
+
+          <label for="ingredient3"> <input type="checkbox" id="ingredient3" name="ingredients" value="mjölk" />
+            Mjölk</label>
+
+          <label for="ingredient4"><input type="checkbox" id="ingredient4" name="ingredients" value="ägg" /> Ägg</label>
+
+          <label for="ingredient5"><input type="checkbox" id="ingredient5" name="ingredients" value="smör" />
+            Smör</label>
+
+        </div>
+
+        <div class="help-text">
+          <label for="instructions">Gör så här</label>
+          
+            <p><strong>Exempel – Så här gör du:</strong></p>
+            <ol>
+              <li>Mät upp vetemjöl och salt i en bunke. Blanda.</li>
+              <li>Tillsätt hälften av mjölken och vispa till en jämn smet.</li>
+              <li>Vispa i äggen.</li>
+              <li>Lägg på en smörklick i stekpannan (en smörklick för varje pannkaka). Hetta upp stekpannan på medelhög
+                effekt.</li>
+              <li>För varje pannkaka: Vispa i botten av pannkakssmeten.</li>
+              <li>När ytan stelnat och blivit matt (brukar ta ca 1-2 min) är det dags att vända och grädda andra sidan.
+                Lyft försiktigt med en stekspade och vänd snabbt.</li>
+            </ol>
+        </div>
+
+        </div>
+      </fieldset>
+
+      <!-- Grupp 4: Om dig -->
+      <fieldset>
+        <legend>Om dig</legend>
+
+        <div class="form-group">
+          <label for="author-name">Ditt namn</label>
+          <input type="text" id="author-name" name="author_name" />
+        </div>
+
+        <div class="form-group">
+          <label for="email">E-post <span class="required">*</span></label>
+          <input type="email" id="email" name="email" placeholder="anna@exempel.se" required />
+          <span class="error-message">✗ Ange en giltig e-postadress</span>
+        </div>
+      </fieldset>
+
+      <button type="submit" class="submit-btn">Skicka recept</button>
+    </form>
+    <br>
+    <hr>
+
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2024 Receptovning. All rights reserved.</p>
+    </footer>
+    </div>
+  </main>
+</body>
+
+</html>
